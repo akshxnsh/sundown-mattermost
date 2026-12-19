@@ -15,7 +15,6 @@ export const defaultFeatureFlags: Record<string, string> = {
     ChannelPermissionActions: 'true',
     ChannelPermissionPolicies: 'true',
     ClassificationMarkings: 'true',
-    ClusterGracefulDrain: 'true',
     ContentFlagging: 'true',
     ContentTypeHeaderLimit: 'true',
     DiscoverableChannels: 'false',
