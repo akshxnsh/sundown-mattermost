@@ -28,8 +28,6 @@ type FeatureFlags struct {
 
 	NormalizeLdapDNs bool
 
-	NotificationMonitoring bool
-
 	// Mask non-held attribute values in the policy editor for delegated admins.
 	AttributeValueMasking bool
 
@@ -253,7 +251,6 @@ func (f *FeatureFlags) SetDefaults() {
 	f.EnableSyncAllUsersForRemoteCluster = false
 	f.AppsEnabled = false
 	f.NormalizeLdapDNs = false
-	f.NotificationMonitoring = true
 	f.AttributeValueMasking = true
 	f.PermissionPolicies = true
 	f.TeamMembershipAccessControl = true
