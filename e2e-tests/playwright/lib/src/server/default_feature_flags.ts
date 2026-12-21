@@ -36,7 +36,6 @@ export const defaultFeatureFlags: Record<string, string> = {
     MobileEphemeralMode: 'false',
     MobileSSOCodeExchange: 'false',
     NormalizeLdapDNs: 'false',
-    NotificationMonitoring: 'true',
     OpenIdAttributeSync: 'true',
     Passkeys: 'false',
     PermissionPolicies: 'true',
